@@ -35,7 +35,7 @@
 ## 🤖Effect demonstration
 This project has implemented the following capabilities (which can be demonstrated directly) centered around "building intelligent functions using AI/ML/LLM":
 ### 📌1) Intelligent task generation (creation of natural language tasks)
-![fig1](imgs\Main_interface.png)
+![fig1](imgs/Main_interface.png)
 Please input natural language, for example:
 > “Remind me to buy groceries tomorrow at 4pm,high priority”
  
@@ -48,7 +48,7 @@ The system will parse and structure the extraction (via `POST /api/ai/parse-task
 - Category
 
 ### 📌2) Intelligent task organization (automatic suggestions)
-![fig2](imgs\Intelligent_AI_assistant_interface2.png) 
+![fig2](imgs/Intelligent_AI_assistant_interface2.png) 
 
 Based on the task content, automatically provide (POST /api/ai/suggest-metadata):
 - Tag suggestions (tags)
@@ -57,8 +57,8 @@ Based on the task content, automatically provide (POST /api/ai/suggest-metadata)
 - Brief recommendation reasons (reason)
 
 ### 📌3) Artificial intelligence assistance function
-![fig3](imgs\Creation_and_Semantic_Search_Interface.png)
-![fig4](imgs\Intelligent_AI_assistant_interface.png)
+![fig3](imgs/Creation_and_Semantic_Search_Interface.png)
+![fig4](imgs/Intelligent_AI_assistant_interface.png)
 
 This project has been implemented and provides an entry point on the front end:
 - Task decomposition: Divide complex tasks into 3 to 7 sub-tasks (`POST /api/ai/breakdown`)
@@ -67,8 +67,8 @@ This project has been implemented and provides an entry point on the front end:
 - Semantic search (`POST /api/tasks/semantic-search`, supports embedding, falls back to keyword search when unavailable)
 
 ### 📌4) CRUD related
-![fig4](imgs\Task_Details_Interface.png)
-![fig4](imgs\Display_and_Search_Interface.png)
+![fig4](imgs/Task_Details_Interface.png)
+![fig4](imgs/Display_and_Search_Interface.png)
 
 
 ## 🚀Quick Start
